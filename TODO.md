@@ -190,3 +190,7 @@ up to date at the end of every milestone.
 - Tests: the fake projector of `test/fixtures/` on the TCP server of the
   kit (one client at a time, like a real projector), the SDK's fake Gladys,
   the kit's clocks (`test/kit/`, copied from `~/code/ref/gladys-testkit`).
+
+## Next patch
+
+- Test "standby applied" timed out once under load (Node 24, ws patch wave of 2026-12-03, green on rerun): give it a real-time budget that holds under a loaded VM.
