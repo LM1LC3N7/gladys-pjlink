@@ -15,6 +15,8 @@ classe 2.
 > Intégration non officielle, sans lien avec la JBMIA (l'association à
 > l'origine de PJLink) ni avec un fabricant de vidéoprojecteurs.
 
+PJLink et son logo sont des marques de la Japan Business Machine and Information System Industries Association (JBMIA). Cette intégration est non officielle, sans lien avec la JBMIA ni approuvée par elle. Les autres noms de marque cités (fabricants de vidéoprojecteurs) sont des marques de leurs titulaires.
+
 ## Installation
 
 1. Sur le vidéoprojecteur, activez **PJLink** (selon la marque : _Réseau_ >

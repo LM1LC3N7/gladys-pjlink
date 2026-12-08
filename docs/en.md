@@ -13,6 +13,8 @@ Optoma, Ricoh, Christie...), class 1 and class 2.
 > Unofficial integration, not affiliated with JBMIA (the association behind
 > PJLink) nor with any projector maker.
 
+PJLink and its logo are trademarks of the Japan Business Machine and Information System Industries Association (JBMIA). This integration is unofficial and is not affiliated with, endorsed or sponsored by JBMIA. The other brand names mentioned (projector makers) are trademarks of their respective owners.
+
 ## Setup
 
 1. On the projector, enable **PJLink** (depending on the maker: _Network_ >

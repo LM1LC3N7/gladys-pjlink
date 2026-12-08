@@ -51,6 +51,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): no logo: JBMIA licenses the PJLink trademark and logo only to licensees who signed its Trademark and Logo Licensing Agreement (https://pjlink.jbmia.or.jp/english/data_cl2/PJLink_3-3.pdf, 'PJLink Specification and Handling Rules for Trademark and Logo', section 5; also frame, margin and colour rules); the logo is in the header of https://pjlink.jbmia.or.jp/english/ but not used; owner JBMIA read in the same document and the footer of the site.
 - Standby never accepted (projector unreachable): kept 2 minutes, not 10 (review 2, R1, decided by
   Louis; like the kept closings of the other modules): beyond that it is given up and the status
   stops saying it is kept, so a projector turned on by the remote afterwards is never stopped.

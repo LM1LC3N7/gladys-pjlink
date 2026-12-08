@@ -40,3 +40,7 @@ The full text of the Apache License, Version 2.0 is in this repository's
 `test/kit/` is copied from the maintainer's own Gladys test kit
 (Apache-2.0, same author): fake TCP devices and clocks. It is not part of the
 Docker image.
+
+## Trademarks
+
+PJLink and its logo are trademarks of the Japan Business Machine and Information System Industries Association (JBMIA). This integration is unofficial and is not affiliated with, endorsed or sponsored by JBMIA. The other brand names mentioned (projector makers) are trademarks of their respective owners.

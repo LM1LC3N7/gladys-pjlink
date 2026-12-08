@@ -12,6 +12,8 @@ User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 > **Work in progress.** First milestone, tested against a fake projector only,
 > never with a real projector.
 
+PJLink and its logo are trademarks of the Japan Business Machine and Information System Industries Association (JBMIA). This integration is unofficial and is not affiliated with, endorsed or sponsored by JBMIA. The other brand names mentioned (projector makers) are trademarks of their respective owners.
+
 ## How it works
 
 ```
